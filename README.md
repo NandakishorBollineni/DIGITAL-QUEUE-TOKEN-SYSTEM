@@ -1,3 +1,5 @@
+> **Authorship note.** Built with Sanchi Chandra Sekhara Sriram ([@chandu-1234567-lab](https://github.com/chandu-1234567-lab)), who authored the commits in this repository. Course project for CSE494 Intelligent NoSQL Databases, Lovely Professional University, 2026-27.
+
 # Digital Queue Token System
 
 An intelligent, centralized, and concurrency-safe queue management web application built using **MongoDB (NoSQL)**, **Python Flask**, and **React.js (Vite)**.
